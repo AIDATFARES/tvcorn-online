@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="64" viewBox="0 0 250 64"><g><rect width="64" height="64" rx="14" fill="#2b2620"/>
+  <path d="M23 15l9 7 9-7" fill="none" stroke="#f2b01e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="11" y="23" width="42" height="29" rx="7" fill="#f2b01e"/>
+  <path d="M27 31v13l12-6.5z" fill="#2b2620"/></g>
+  <text x="76" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#201c17">TVCorn</text></svg>
